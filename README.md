@@ -71,7 +71,7 @@ This repository is organized around a five-tier defense-in-depth model that conn
 * **Institutional Authority:** Enacts the governance authorities of the **Chief AI Officer (CAIO)** and charters the **Enterprise AI Governance Board (EAIGB)**, integrating the CISO, Chief Privacy Officer (CPO), Chief Legal Officer (CLO), Chief Data Officer (CDO), and Mission System Owners.
 * **Voting Quorum & Determinations:** Formalizes a mandatory 60% voting quorum requiring affirmative concurrence from both Security and Legal/Privacy before any high-impact deployment can proceed.
 * **Three-Tier Impact Stratification:**
-  * **Tier 3 (High-Impact / Rights- & Safety-Impacting):** Mandatory CAIO and EAIGB formal voting; full pre-deployment red-teaming, TEVV audits, and continuous continuous monitoring required.
+  * **Tier 3 (High-Impact / Rights- & Safety-Impacting):** Mandatory CAIO and EAIGB formal voting; full pre-deployment red-teaming, TEVV audits, and continuous monitoring required.
   * **Tier 2 (Internal Enterprise Operations):** Semi-autonomous internal systems (e.g., code assist, internal knowledge search); requires baseline technical audits and annual re-certification.
   * **Tier 1 (Low-Risk Productivity Utilities):** Non-sensitive exploratory utilities with zero corporate data ingress; expedited self-attestation.
 * **Core Artifact:** [`docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md`](docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md)
@@ -109,13 +109,18 @@ This repository is organized around a five-tier defense-in-depth model that conn
 </details>
 
 <details>
-<summary><b>Tier 4: Autonomous Agent Boundaries & Sandboxing (CISA Agentic AI Guide)</b></summary>
+<summary><b>Tier 4: Autonomous Agent Boundaries & Sandboxing (CISA Agentic AI Guide) — [LIVE ARTIFACT]</b></summary>
 
-* **Agent Identity & Authentication:** Mandates unique, cryptographically verifiable non-human identities (PKI x.509 machine certs / OAuth2 workload tokens) for every autonomous AI agent.
-* **Credential Ephemerality:** Enforces short-lived execution credentials (max 1-hour validity) prohibiting long-lived static API secrets in agent memory.
-* **Platform-Enforced Least-Privilege Allowlists:** Strict functional boundaries preventing agent scope creep (**OWASP LLM08 Excessive Agency**); tool execution restricted to verified schemas.
-* **Deterministic Sandboxing & Circuit Breakers:** Mandatory isolated container environments (gVisor/Firecracker microVMs) with strict egress filtering and anomaly triggers for abnormal loop execution or token spikes.
-* **Core Artifact:** `docs/03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md` *(Checkpoint 4)*
+* **Agent Workload Identity:** Mandates non-human cryptographic machine identities utilizing **SPIFFE/SPIRE X.509 SVIDs** and enforces mutual TLS (mTLS) communication across orchestrator meshes.
+* **Ephemeral Credential Lifecycle:** Eliminates static API secrets in system prompts; enforces dynamically scoped tokens with a strict Time-to-Live (TTL) ceiling of $\le 60\text{ minutes}$ (down to $\le 15\text{ minutes}$ for read-only retrieval).
+* **Four-Tier Autonomy Taxonomy:**
+  * *Tier 0 (Read-Only):* Autonomous search and ingestion with deterministic rate-limiting.
+  * *Tier 1 (Idempotent Mutation):* Autonomous staging and draft formatting with automated rollback.
+  * *Tier 2 (High-Consequence Enterprise Actions):* Synchronous Human-in-the-Loop (HITL) gate for database writes, customer communications, and financial actions.
+  * *Tier 3 (Critical / Irreversible Operations):* Multi-Party Authorization (MPA) and hardware interlocks for code deployment, IAM policy modifications, and industrial control.
+* **10-Tool Archetype Privilege Matrix:** Concrete mappings covering semantic search, SQL querying, code execution, communications, ERP, SOC triage, incident containment, IAM, cloud IaC, and SCADA telemetry.
+* **Runtime Sandboxing & Circuit Breakers:** Kernel isolation via **gVisor (`runsc`)** or **Firecracker microVMs**, read-only root filesystems, strict FQDN egress allowlisting, token velocity caps ($\le 50{,}000\text{ tokens/min}$), and recursion depth limits ($\le 5\text{ loops}$).
+* **Core Artifact:** [`docs/03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md`](docs/03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md)
 
 </details>
 
@@ -139,8 +144,8 @@ This repository is organized around a five-tier defense-in-depth model that conn
 | **CP 1** | **[`00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md`](docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md)** | OMB M-24-10, NIST AI RMF (GOVERN) | Institutional charter, CAIO authorities, EAIGB voting matrix, and 3-tier risk classification. | **Completed** |
 | **CP 2** | **[`01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv`](01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv)** | OMB M-24-10 Sec. 3(a)(iv), Appendix I, NIST AI RMF (MAP) | 24-field operational inventory tracking 15 systems: model cards, tool-calling hooks, rights/safety determinations, and ephemeral machine identities. | **Completed** |
 | **CP 3** | **[`02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md`](docs/02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md)** | NIST AI 600-1, OWASP LLM 1.0, NSA/CISA, NIST AI RMF (MEASURE) | Concrete TEVV test procedures across 6 audit suites: prompt injection, factual grounding, privacy, agentic hooks, bias, and scoring calculus. | **Completed** |
-| **CP 4** | **`03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md`** | CISA Agentic AI Guide, Five Eyes Joint Advisory | Platform-enforced allowlists, ephemeral PKI agent identities, container sandboxing, and circuit breakers. | 🔄 *Next Up* |
-| **CP 5** | **`04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md`** | OMB M-24-10 Sec. 5, NIST AI RMF (MANAGE) | CAIO Risk Determination & Authorization Memo template, runaway agent kill-switch, and appeal procedures. | ⏳ *Planned* |
+| **CP 4** | **[`03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md`](docs/03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md)** | CISA Agentic AI Guide, Five Eyes Joint Advisory, NIST SP 800-53 (AC-6, SC-3) | Platform-enforced allowlists, ephemeral PKI agent identities, container sandboxing, and circuit breakers. | **Completed** |
+| **CP 5** | **`04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md`** | OMB M-24-10 Sec. 5, NIST AI RMF (MANAGE) | CAIO Risk Determination & Authorization Memo template, runaway agent kill-switch, and appeal procedures. | 🔄 *Next Up* |
 
 ---
 
@@ -217,7 +222,7 @@ This repository is organized around a five-tier defense-in-depth model that conn
 * **Author**: Kelvin Mramba
 * **Specialization**: Federal Cybersecurity Governance, Risk, & Compliance (GRC) | AI Trust, Safety & Red-Teaming
 * **GitHub**: [github.com/vinnystyle1](https://github.com/vinnystyle1)
-* **LinkedIn**: [[suspicious link removed]](https://www.[suspicious link removed])
+* **LinkedIn**: [linkedin.com/in/kelvinmramba](https://www.linkedin.com/in/kelvinmramba)
 * **Email**: [kelvinmramba@gmail.com](mailto:kelvinmramba@gmail.com)
 
 ### 📖 Citation
@@ -230,3 +235,4 @@ If citing or adapting this repository in academic research, enterprise AI polici
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
+ 
