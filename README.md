@@ -230,5 +230,3 @@ bibtex
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
-
-}
