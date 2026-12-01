@@ -11,41 +11,9 @@ The rapid enterprise integration of foundation models, generative tools, and aut
 **The Enterprise AI Governance & Trustworthiness Audit Playbook** translates these federal mandates into an end-to-end, practitioner-grade operational toolkit. Rather than stopping at abstract policies, this repository provides the exact instruments required by Chief AI Officers (CAIOs), Authorizing Officials (AOs), and compliance auditors to inventory, test, authorize, and control generative and agentic AI systems.
 
 
-## 🏛️ The Five-Tier Operational Architecture
+## 🏛️ The Five-Tier Operational Architecture <details> <summary><b>📐 
 
-┌────────────────────────────────────────────────────────────────────────┐
-│                   TIER 1: STRATEGIC GOVERNANCE CHARTER                 │
-│    OMB M-24-10 CAIO Mandate  •  Enterprise AI Governance Board (EAIGB) │
-│    NIST AI RMF (GOVERN Function)  •  3-Tier Impact Categorization      │
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    │
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│               TIER 2: OPERATIONAL INTAKE & INVENTORY ENGINE            │
-│    Annual AI Use-Case Register  • OMB M-24-10 Rights/Safety Presumption│
-│    Data Classification & Provenance Tracking  •  Vendor SLA Review     │
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    │
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│             TIER 3: TECHNICAL TRUSTWORTHINESS AUDIT ENGINE             │
-│    NIST AI 600-1 GenAI Profile  •  OWASP Top 10 for LLMs Audit Check   │
-│    Prompt Injection Defense  •  Hallucination & Bias TEVV Benchmarks   │
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    │
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│             TIER 4: AUTONOMOUS AGENT BOUNDARIES & SANDBOXING           │
-│    CISA Agentic AI Guidelines  •  Cryptographic PKI Agent Identities   |
-│    Ephemeral Credentials (<1hr)  •  Platform Least-Privilege Allowlists│
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    │
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│            TIER 5: AUTHORIZATION DECISION & INCIDENT PLAYBOOK          │
-│    Formal CAIO Risk Determination Memo  •  Continuous Telemetry Alerts │
-│    Emergency Runaway Agent Kill-Switch  •  Human Redress Workflows     │
-└────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────┐ │ TIER 1: STRATEGIC GOVERNANCE CHARTER │ │ OMB M-24-10 CAIO Mandate • Enterprise AI Governance Board (EAIGB) │ │ NIST AI RMF (GOVERN Function) • 3-Tier Impact Categorization │ └───────────────────────────────────┬────────────────────────────────────┘ │ ▼ ┌────────────────────────────────────────────────────────────────────────┐ │ TIER 2: OPERATIONAL INTAKE &amp; INVENTORY ENGINE │ │ Annual AI Use-Case Register • OMB M-24-10 Rights/Safety Presumption│ │ Data Classification &amp; Provenance Tracking • Vendor SLA Review │ └───────────────────────────────────┬────────────────────────────────────┘ │ ▼ ┌────────────────────────────────────────────────────────────────────────┐ │ TIER 3: TECHNICAL TRUSTWORTHINESS AUDIT ENGINE │ │ NIST AI 600-1 GenAI Profile • OWASP Top 10 for LLMs Audit Check │ │ Prompt Injection Defense • Hallucination &amp; Bias TEVV Benchmarks │ └───────────────────────────────────┬────────────────────────────────────┘ │ ▼ ┌────────────────────────────────────────────────────────────────────────┐ │ TIER 4: AUTONOMOUS AGENT BOUNDARIES &amp; SANDBOXING │ │ CISA Agentic AI Guidelines • Cryptographic PKI Agent Identities │ │ Ephemeral Credentials (&lt;1hr) • Platform Least-Privilege Allowlists│ └───────────────────────────────────┬────────────────────────────────────┘ │ ▼ ┌────────────────────────────────────────────────────────────────────────┐ │ TIER 5: AUTHORIZATION DECISION &amp; INCIDENT PLAYBOOK │ │ Formal CAIO Risk Determination Memo • Continuous Telemetry Alerts │ │ Emergency Runaway Agent Kill-Switch • Human Redress Workflows │ └────────────────────────────────────────────────────────────────────────┘
 
 
 
