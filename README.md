@@ -228,5 +228,4 @@ If citing or adapting this repository in academic research, enterprise AI polici
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
-  howpublished = {\url{https://github.com/<span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Vinnystyle1</span>/GenAI-Governance-and-Agentic-Defense}}
-}
+  howpublished = {\url{https://github.com/<span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Vinnystyle1</span>/GenAI-Governance-and-Agentic-Defense}
