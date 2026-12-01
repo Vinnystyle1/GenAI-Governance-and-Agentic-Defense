@@ -6,11 +6,11 @@
 # GenAI-Governance-and-Agentic-Defense
 ### An Operational Risk Architecture & Technical Assurance Framework for Frontier Models and Autonomous Agents
 
-[![NIST AI RMF 1.0]([suspicious link removed])](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf)
-[![NIST AI 600-1]([suspicious link removed])](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
-[![OMB M-24-10]([suspicious link removed])](https://www.whitehouse.gov/wp-content/uploads/2024/03/M-24-10-Advancing-Governance-Innovation-and-Risk-Management-for-Agency-Use-of-Artificial-Intelligence.pdf)
-[![CISA Agentic AI]([suspicious link removed])](https://www.cisa.gov)
-[![OWASP LLM 1.0]([suspicious link removed])](https://owasp.org/projects/top-10-for-large-language-model-applications)
+[![NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf)
+[![NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
+[![OMB M-24-10](https://www.whitehouse.gov/wp-content/uploads/2024/03/M-24-10-Advancing-Governance-Innovation-and-Risk-Management-for-Agency-Use-of-Artificial-Intelligence.pdf)
+[![CISA Agentic AI](https://www.cisa.gov)
+[![OWASP LLM 1.0](https://owasp.org/projects/top-10-for-large-language-model-applications)
 
 <p align="center">
   <b>Bridging Socio-Technical AI Governance with Hardened Runtime Agentic Engineering</b><br>
@@ -39,20 +39,20 @@ This repository is organized around a five-tier defense-in-depth model that conn
 ┌──────────────────────────────────────────────────────────────────────────────────┐
 │                      TIER 1: STRATEGIC GOVERNANCE CHARTER                        │
 │   OMB M-24-10 CAIO Mandate  •  Enterprise AI Governance Board (EAIGB) Quorum     │
-│   NIST AI RMF (GOVERN Function)  •  3-Tier Socio-Technical Impact Categorization  │
+│   NIST AI RMF (GOVERN Function)  •  3-Tier Socio-Technical Impact Categorization │
 └────────────────────────────────────────┬─────────────────────────────────────────┘
                                          │
                                          ▼
 ┌──────────────────────────────────────────────────────────────────────────────────┐
 │                  TIER 2: OPERATIONAL INTAKE & INVENTORY ENGINE                   │
 │   Annual Public/Agency Inventory  •  OMB M-24-10 Rights/Safety Presumption Lists │
-│   Model Provenance & Card Verification  •  Training Data Ingress Classification │
+│   Model Provenance & Card Verification  •  Training Data Ingress Classification  │
 └────────────────────────────────────────┬─────────────────────────────────────────┘
                                          │
                                          ▼
 ┌──────────────────────────────────────────────────────────────────────────────────┐
 │                 TIER 3: TECHNICAL TRUSTWORTHINESS AUDIT ENGINE                   │
-│   NIST AI 600-1 GenAI Profile  •  OWASP Top 10 for LLMs Vulnerability Matrix    │
+│   NIST AI 600-1 GenAI Profile  •  OWASP Top 10 for LLMs Vulnerability Matrix     │
 │   Adversarial Prompt Injection TEVV  •  Confabulation & Bias Benchmark Protocols │
 └────────────────────────────────────────┬─────────────────────────────────────────┘
                                          │
@@ -213,9 +213,9 @@ This repository is organized around a five-tier defense-in-depth model that conn
 
 ## 👤 Author & Inquiries
 
-* **Author**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[Kelvin Mramba]</span>
+* **Author**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Kelvin Mramba</span>
 * **Specialization**: Federal Cybersecurity Governance, Risk, & Compliance (GRC) | AI Trust, Safety & Red-Teaming
-* **LinkedIn**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[: https://linkedin.com/in/kelvinmramba]</span>
+* **LinkedIn**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;"> https://linkedin.com/in/kelvinmramba</span>
 * **Email**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[:kelvinmramba@gmail.com]</span>
 
 ### 📖 Citation
@@ -228,5 +228,5 @@ If citing or adapting this repository in academic research, enterprise AI polici
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
-  howpublished = {\url{https://github.com/<span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[Vinnystyle1]</span>/GenAI-Governance-and-Agentic-Defense}}
+  howpublished = {\url{https://github.com/<span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Vinnystyle1</span>/GenAI-Governance-and-Agentic-Defense}}
 }
