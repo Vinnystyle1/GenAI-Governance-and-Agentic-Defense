@@ -6,11 +6,11 @@
 # GenAI-Governance-and-Agentic-Defense
 ### An Operational Risk Architecture & Technical Assurance Framework for Frontier Models and Autonomous Agents
 
-[![NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf)
-[![NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
-[![OMB M-24-10](https://www.whitehouse.gov/wp-content/uploads/2024/03/M-24-10-Advancing-Governance-Innovation-and-Risk-Management-for-Agency-Use-of-Artificial-Intelligence.pdf)
-[![CISA Agentic AI](https://www.cisa.gov)
-[![OWASP LLM 1.0](https://owasp.org/projects/top-10-for-large-language-model-applications)
+[NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf)
+[NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
+[OMB M-24-10](https://www.whitehouse.gov/wp-content/uploads/2024/03/M-24-10-Advancing-Governance-Innovation-and-Risk-Management-for-Agency-Use-of-Artificial-Intelligence.pdf)
+[CISA Agentic AI](https://www.cisa.gov)
+[OWASP LLM 1.0](https://owasp.org/projects/top-10-for-large-language-model-applications)
 
 <p align="center">
   <b>Bridging Socio-Technical AI Governance with Hardened Runtime Agentic Engineering</b><br>
