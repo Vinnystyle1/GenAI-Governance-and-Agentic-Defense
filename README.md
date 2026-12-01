@@ -1,73 +1,232 @@
-# Enterprise AI Governance & Trustworthiness Audit Playbook
 
-> **An Operational Risk Architecture Operationalizing OMB Memorandum M-24-10, NIST AI RMF 1.0 (NIST AI 100-1), NIST AI 600-1 (Generative AI Profile), CISA Agentic AI Security Guidelines, and the OWASP Top 10 for LLMs.**
+
+
+<div align="center">
+
+# GenAI-Governance-and-Agentic-Defense
+### An Operational Risk Architecture & Technical Assurance Framework for Frontier Models and Autonomous Agents
+
+[![NIST AI RMF 1.0]([suspicious link removed])](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf)
+[![NIST AI 600-1]([suspicious link removed])](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
+[![OMB M-24-10]([suspicious link removed])](https://www.whitehouse.gov/wp-content/uploads/2024/03/M-24-10-Advancing-Governance-Innovation-and-Risk-Management-for-Agency-Use-of-Artificial-Intelligence.pdf)
+[![CISA Agentic AI]([suspicious link removed])](https://www.cisa.gov)
+[![OWASP LLM 1.0]([suspicious link removed])](https://owasp.org/projects/top-10-for-large-language-model-applications)
+
+<p align="center">
+  <b>Bridging Socio-Technical AI Governance with Hardened Runtime Agentic Engineering</b><br>
+  <i>A comprehensive federal and enterprise GRC suite operationalizing Chief AI Officer (CAIO) authorities, annual intake registers, Testing, Evaluation, Verification, and Validation (TEVV) test batteries, and cryptographic tool-calling execution sandboxes.</i>
+</p>
 
 ---
 
-## 📌 Executive Overview
+</div>
 
-The rapid enterprise integration of foundation models, generative tools, and autonomous software agents has outpaced traditional compliance and cybersecurity frameworks. In response, federal authorities have enacted binding mandates—most notably **OMB Memorandum M-24-10** and the **NIST AI Risk Management Framework (AI RMF 1.0)**—requiring organizations to move beyond informal experimentation into institutionalized governance, verifiable testing, and continuous oversight.
+## 📌 Executive Summary & Operational Context
 
-**The Enterprise AI Governance & Trustworthiness Audit Playbook** translates these federal mandates into an end-to-end, practitioner-grade operational toolkit. Rather than stopping at abstract policies, this repository provides the exact instruments required by Chief AI Officers (CAIOs), Authorizing Officials (AOs), and compliance auditors to inventory, test, authorize, and control generative and agentic AI systems.
+The accelerated integration of foundation models, generative tool chains, and multi-agent autonomous architectures across enterprise infrastructure has introduced acute socio-technical and cyber-physical risks. Conventional Governance, Risk, and Compliance (GRC) methodologies—grounded in periodic, point-in-time security audits and static questionnaires—are incapable of bounding probabilistic, self-modifying, and non-deterministic software systems. 
+
+In response, federal oversight has shifted from voluntary guidelines to binding regulatory enforcement, led by **OMB Memorandum M-24-10** (*Advancing Governance, Innovation, and Risk Management for Agency Use of Artificial Intelligence*), the **NIST AI Risk Management Framework (NIST AI 100-1)**, and **NIST AI 600-1** (*Generative AI Profile*). Concurrently, international cybersecurity authorities (led by CISA and Five Eyes partners) have identified autonomous agentic systems—specifically systems with unconstrained tool-calling permissions and long-lived API credentials—as significant vectors for privilege escalation, data exfiltration, and cascading infrastructure failures.
+
+**GenAI-Governance-and-Agentic-Defense** delivers an end-to-end, audit-ready operational framework. It equips Chief AI Officers (CAIOs), Chief Information Security Officers (CISOs), and risk assessors with concrete artifacts: from institutional board charters and rights-impacting intake registers to deterministic runtime privilege allowlists and emergency runaway agent containment runbooks.
+
+---
+
+## 🏛️ The Five-Tier Operational Architecture
+
+This repository is organized around a five-tier defense-in-depth model that connects strategic executive oversight directly to runtime agent execution boundaries:
 
 
-## 🏛️ The Five-Tier Operational Architecture <details> <summary><b>📐 
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│                      TIER 1: STRATEGIC GOVERNANCE CHARTER                        │
+│   OMB M-24-10 CAIO Mandate  •  Enterprise AI Governance Board (EAIGB) Quorum     │
+│   NIST AI RMF (GOVERN Function)  •  3-Tier Socio-Technical Impact Categorization  │
+└────────────────────────────────────────┬─────────────────────────────────────────┘
+                                         │
+                                         ▼
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│                  TIER 2: OPERATIONAL INTAKE & INVENTORY ENGINE                   │
+│   Annual Public/Agency Inventory  •  OMB M-24-10 Rights/Safety Presumption Lists │
+│   Model Provenance & Card Verification  •  Training Data Ingress Classification │
+└────────────────────────────────────────┬─────────────────────────────────────────┘
+                                         │
+                                         ▼
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│                 TIER 3: TECHNICAL TRUSTWORTHINESS AUDIT ENGINE                   │
+│   NIST AI 600-1 GenAI Profile  •  OWASP Top 10 for LLMs Vulnerability Matrix    │
+│   Adversarial Prompt Injection TEVV  •  Confabulation & Bias Benchmark Protocols │
+└────────────────────────────────────────┬─────────────────────────────────────────┘
+                                         │
+                                         ▼
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│                TIER 4: AUTONOMOUS AGENT BOUNDARIES & EXECUTION                   │
+│   CISA Agentic AI Guide Controls  •  Cryptographic Non-Human Machine Identities  │
+│   Ephemeral Workload Credentials (<1hr)  •  Platform-Enforced Tool Allowlists    │
+└────────────────────────────────────────┬─────────────────────────────────────────┘
+                                         │
+                                         ▼
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│               TIER 5: AUTHORIZATION DECISION & INCIDENT RESPONSE                 │
+│   Formal CAIO Risk Determination Memo  •  Real-Time Drift & Egress Telemetry     │
+│   Emergency Out-of-Band Agent Kill-Switch  •  Human Redress & Appeal Workflows   │
+└──────────────────────────────────────────────────────────────────────────────────┘
 
-┌────────────────────────────────────────────────────────────────────────┐ │ TIER 1: STRATEGIC GOVERNANCE CHARTER │ │ OMB M-24-10 CAIO Mandate • Enterprise AI Governance Board (EAIGB) │ │ NIST AI RMF (GOVERN Function) • 3-Tier Impact Categorization │ └───────────────────────────────────┬────────────────────────────────────┘ │ ▼ ┌────────────────────────────────────────────────────────────────────────┐ │ TIER 2: OPERATIONAL INTAKE &amp; INVENTORY ENGINE │ │ Annual AI Use-Case Register • OMB M-24-10 Rights/Safety Presumption│ │ Data Classification &amp; Provenance Tracking • Vendor SLA Review │ └───────────────────────────────────┬────────────────────────────────────┘ │ ▼ ┌────────────────────────────────────────────────────────────────────────┐ │ TIER 3: TECHNICAL TRUSTWORTHINESS AUDIT ENGINE │ │ NIST AI 600-1 GenAI Profile • OWASP Top 10 for LLMs Audit Check │ │ Prompt Injection Defense • Hallucination &amp; Bias TEVV Benchmarks │ └───────────────────────────────────┬────────────────────────────────────┘ │ ▼ ┌────────────────────────────────────────────────────────────────────────┐ │ TIER 4: AUTONOMOUS AGENT BOUNDARIES &amp; SANDBOXING │ │ CISA Agentic AI Guidelines • Cryptographic PKI Agent Identities │ │ Ephemeral Credentials (&lt;1hr) • Platform Least-Privilege Allowlists│ └───────────────────────────────────┬────────────────────────────────────┘ │ ▼ ┌────────────────────────────────────────────────────────────────────────┐ │ TIER 5: AUTHORIZATION DECISION &amp; INCIDENT PLAYBOOK │ │ Formal CAIO Risk Determination Memo • Continuous Telemetry Alerts │ │ Emergency Runaway Agent Kill-Switch • Human Redress Workflows │ └────────────────────────────────────────────────────────────────────────┘
 
+### Detailed Architectural Specifications
 
+<details>
+<summary><b>Tier 1: Strategic Governance & Institutional Authority (OMB M-24-10 / NIST AI RMF GOVERN)</b></summary>
+
+* **Institutional Authority:** Enacts the governance authorities of the **Chief AI Officer (CAIO)** and charters the **Enterprise AI Governance Board (EAIGB)**, integrating the CISO, Chief Privacy Officer (CPO), Chief Legal Officer (CLO), Chief Data Officer (CDO), and Mission System Owners.
+* **Voting Quorum & Determinations:** Formalizes a mandatory 60% voting quorum requiring affirmative concurrence from both Security and Legal/Privacy before any high-impact deployment can proceed.
+* **Three-Tier Impact Stratification:**
+  * **Tier 3 (High-Impact / Rights- & Safety-Impacting):** Mandatory CAIO and EAIGB formal voting; full pre-deployment red-teaming, TEVV audits, and continuous continuous monitoring required.
+  * **Tier 2 (Internal Enterprise Operations):** Semi-autonomous internal systems (e.g., code assist, internal knowledge search); requires baseline technical audits and annual re-certification.
+  * **Tier 1 (Low-Risk Productivity Utilities):** Non-sensitive exploratory utilities with zero corporate data ingress; expedited self-attestation.
+* **Core Artifact:** [`docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md`](docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md)
+
+</details>
+
+<details>
+<summary><b>Tier 2: Operational Intake & Use-Case Inventory Engine (OMB M-24-10 Section 3)</b></summary>
+
+* **System Identification & Ingestion:** Captures comprehensive system profiles including model architecture (commercial SaaS, fine-tuned open-weights, proprietary embeddings), hosting boundary, and data ingress classifications.
+* **Rights- and Safety-Impacting Presumption Lists:** Operationalizes OMB M-24-10 Appendix I (e.g., biometric identification, criminal justice, benefits determination, critical infrastructure control, automated personnel actions).
+* **Supply Chain & Provenance Vetting:** Tracks Foundation Model vendors, Model Cards, training data provenance, licensing, and vendor data retention/training opt-out verification.
+* **Core Artifact:** `01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv` *(Checkpoint 2)*
+
+</details>
+
+<details>
+<summary><b>Tier 3: Technical Trustworthiness Audit Engine (NIST AI 600-1 / OWASP Top 10)</b></summary>
+
+* **Testing, Evaluation, Verification, and Validation (TEVV):** Concrete pre-deployment test battery evaluating foundation models across NIST AI 100-1 trustworthiness characteristics.
+* **Adversarial Red-Teaming:** Standardized test procedures for **OWASP LLM01 (Prompt Injection & Jailbreaking)**, direct/indirect system prompt extraction, and adversarial transferability.
+* **Integrity & Output Validation:** Benchmarking hallucination and confabulation rates (**NIST AI 600-1 Category 1**), ground-truth retrieval fidelity (RAG context recall), and automated output sanitization (**OWASP LLM02**).
+* **Data Protection & Demographic Equity:** Data privacy extraction defense (**OWASP LLM06**), PII/CUI exfiltration prevention, and disparate impact/demographic parity testing.
+* **Core Artifact:** `docs/02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md` *(Checkpoint 3)*
+
+</details>
+
+<details>
+<summary><b>Tier 4: Autonomous Agent Boundaries & Sandboxing (CISA Agentic AI Guide)</b></summary>
+
+* **Agent Identity & Authentication:** Mandates unique, cryptographically verifiable non-human identities (PKI x.509 machine certs / OAuth2 workload tokens) for every autonomous AI agent.
+* **Credential Ephemerality:** Enforces short-lived execution credentials (max 1-hour validity) prohibiting long-lived static API secrets in agent memory.
+* **Platform-Enforced Least-Privilege Allowlists:** Strict functional boundaries preventing agent scope creep (**OWASP LLM08 Excessive Agency**); tool execution restricted to verified schemas.
+* **Deterministic Sandboxing & Circuit Breakers:** Mandatory isolated container environments (gVisor/Firecracker microVMs) with strict egress filtering and anomaly triggers for abnormal loop execution or token spikes.
+* **Core Artifact:** `docs/03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md` *(Checkpoint 4)*
+
+</details>
+
+<details>
+<summary><b>Tier 5: Authorization Decision & Incident Response (OMB M-24-10 / NIST AI RMF MANAGE)</b></summary>
+
+* **Formal Authorization Package:** Transition from intake and audit to executive sign-off via the **CAIO AI Risk Determination & Authorization Memo** (issuing Full Authorization, Conditional Authorization with Guardrails, or Rejection).
+* **Continuous Operational Telemetry:** Real-time drift detection, prompt injection monitoring, and automated alerts for anomalous output patterns.
+* **Emergency Containment Playbook:** Rapid-response runbooks for compromised agents, data poisoning, cascading tool failures, and the **Emergency Autonomous Agent Kill-Switch Protocol**.
+* **Human Redress & Accountability:** Formal appeal channels and fallback human adjudication pathways for affected individuals under federal rights-impacting mandates.
+* **Core Artifacts:** `docs/04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md` *(Checkpoint 5)*
+
+</details>
+
+---
 
 ## 📂 Deliverables & Repository Staging Roadmap
 
-This playbook is organized across five staged checkpoints, providing complete lifecycle coverage from initial chartering to runtime incident response:
-
 | Checkpoint | Deliverable File | Core Standards Aligned | Operational Focus | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **CP 1** | **[`00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md`](docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md)** | OMB M-24-10, NIST AI RMF (GOVERN) | Institutional charter, CAIO authorities, EAIGB voting matrix, and 3-tier risk classification. | **Live** |
-| **CP 2** | **`01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv`** | OMB M-24-10 Sec. 3(a)(iv), Appendix I | Operational inventory tracking model architecture, training provenance, tool-calling hooks, and safety/rights presumpions. | *Planned* |
-| **CP 3** | **`02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md`** | NIST AI 600-1, OWASP LLM 1.0, NSA/CISA | Concrete test procedures for prompt injection, data leakage, confabulation, and demographic bias. | *Planned* |
-| **CP 4** | **`03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md`** | CISA Agentic AI Guide, Five Eyes Joint Advisory | Platform-enforced allowlists, ephemeral PKI agent identities, container sandboxing, and circuit breakers. | *Planned* |
-| **CP 5** | **`04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md`** | OMB M-24-10 Sec. 5, NIST AI RMF (MANAGE) | CAIO Risk Determination & Authorization Memo template, runaway agent kill-switch, and appeal procedures. | *Planned* |
+| :---: | :--- | :--- | :--- | :---: |
+| **CP 1** | **[`00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md`](docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md)** | OMB M-24-10, NIST AI RMF (GOVERN) | Institutional charter, CAIO authorities, EAIGB voting matrix, and 3-tier risk classification. | **Completed** |
+| **CP 2** | **`01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv`** | OMB M-24-10 Sec. 3(a)(iv), Appendix I | Operational inventory tracking model architecture, training provenance, tool-calling hooks, and safety/rights presumpions. | 🔄 *In Progress* |
+| **CP 3** | **`02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md`** | NIST AI 600-1, OWASP LLM 1.0, NSA/CISA | Concrete test procedures for prompt injection, data leakage, confabulation, and demographic bias. | ⏳ *Planned* |
+| **CP 4** | **`03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md`** | CISA Agentic AI Guide, Five Eyes Joint Advisory | Platform-enforced allowlists, ephemeral PKI agent identities, container sandboxing, and circuit breakers. | ⏳ *Planned* |
+| **CP 5** | **`04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md`** | OMB M-24-10 Sec. 5, NIST AI RMF (MANAGE) | CAIO Risk Determination & Authorization Memo template, runaway agent kill-switch, and appeal procedures. | ⏳ *Planned* |
 
-
+---
 
 ## ⚖️ Key Federal Framework Crosswalk
 
+<details open>
+<summary><b>🏛️ OMB Memorandum M-24-10: Federal AI Governance Mandates</b></summary>
 
-┌─────────────────────────┬──────────────────────────────────────────────┐
-│ STATUTE / FRAMEWORK     │ CORE GOVERNANCE IMPLEMENTATION               │
-├─────────────────────────┼──────────────────────────────────────────────┤
-│ OMB Memorandum M-24-10  │ Chief AI Officer (CAIO) role, Governance     │
-│                         │ Board, Annual Inventory, Minimum Practices   │
-├─────────────────────────┼──────────────────────────────────────────────┤
-│ NIST AI RMF 1.0         │ Govern, Map, Measure, Manage core lifecycle  │
-│ (NIST AI 100-1)         │ functions and Trustworthy AI characteristics │
-├─────────────────────────┼──────────────────────────────────────────────┤
-│ NIST AI 600-1           │ 12 specialized Generative AI risk profiles   │
-│ (GenAI Profile)         │ (confabulation, privacy, prompt injection)   │
-├─────────────────────────┼──────────────────────────────────────────────┤
-│ CISA Agentic AI Guide   │ Five Eyes controls for autonomous agents: PKI│
-│ (May 2026 Advisory)     │ credentials, circuit breakers, sandboxing    │
-├─────────────────────────┼──────────────────────────────────────────────┤
-│ OWASP Top 10 for LLMs   │ LLM01 Prompt Injection, LLM02 Insecure Output│
-│                         │ LLM06 Data Leakage, LLM08 Excessive Agency   │
-└─────────────────────────┴──────────────────────────────────────────────┘
+| Mandate / Clause | Operational Governance Requirement | Repository Implementation |
+| :--- | :--- | :--- |
+| **Section 3(a)** | Agency-wide AI governance structure and appointment of dedicated Chief AI Officer (CAIO). | `00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md` (CAIO authorities & voting quorum). |
+| **Section 3(a)(iii)** | Establishment of an agency AI Governance Body convening cross-functional executives. | `00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md` (EAIGB charter & stakeholder makeup). |
+| **Section 3(a)(iv)** | Annual comprehensive inventory of all agency AI use cases, including public reporting. | `01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv` (Standardized intake & reporting fields). |
+| **Section 5(a) & (b)** | Minimum risk management practices for rights-impacting and safety-impacting AI use cases. | `02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md` (Mandatory baseline safeguards). |
+| **Section 5(c)(v)** | Ongoing monitoring, regular re-evaluation, and human oversight/appeal mechanisms. | `04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md` (Continuous telemetry & human redress). |
 
+</details>
 
-## 👤 Author & Professional Inquiries
+<details>
+<summary><b>🔬 NIST AI RMF 1.0 (NIST AI 100-1): Socio-Technical Lifecycle Functions</b></summary>
 
-* **Author**: [Kelvin Mramba
-* **Focus**: Federal Cybersecurity Governance, Risk, & Compliance (GRC) | AI Risk Architecture
-* **LinkedIn**: [linkedin.com/in/kelvinmramba](https://linkedin.com/in/kelvinmramba)
-* **Email**: [kelvinmramba@outlook.com]
+| Function | Framework Objective | Operational Implementation in Playbook |
+| :--- | :--- | :--- |
+| **GOVERN (GV)** | Institutional culture, accountability structures, legal compliance, and risk tolerances. | Institutionalized in `00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md` via EAIGB policies. |
+| **MAP (MP)** | Context categorization, classification of system capabilities, and identification of risk blast radius. | Operationalized in `01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv` via system profiling. |
+| **MEASURE (MS)** | Rigorous testing, quantitative benchmarking, TEVV protocols, and tracking of metrics. | Codified in `02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md` via adversarial test cases. |
+| **MANAGE (MN)** | Prioritizing, mitigating, and responding to deployed AI risks and incident containment. | Enforced in `03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md` & `04_AI_INCIDENT_PLAYBOOK.md`. |
+
+</details>
+
+<details>
+<summary><b>🤖 NIST AI 600-1: Generative AI Risk Profile</b></summary>
+
+| Risk Profile Category | Specific Generative AI Hazard | Audit Procedure & Defensive Safeguard |
+| :--- | :--- | :--- |
+| **Risk 1: Confabulation** | Plausible but factually erroneous assertions (hallucinations). | RAG citation grounding benchmarks and strict temperature constraints. |
+| **Risk 2: Data Privacy** | Exposure of PII, CUI, or proprietary training weights via extraction. | Automated pre-generation token masking and differential privacy checks. |
+| **Risk 3: Information Security** | Prompt injection (direct/indirect) hijacking model control plane. | Dual-LLM intent verification firewalls and input guardrail filtering. |
+| **Risk 4: Toxic Content & Bias** | Discriminatory outputs and algorithmic disparate impact. | Pre-release demographic parity audits and adversarial red-teaming batteries. |
+| **Risk 5: Autonomous Action** | Tool manipulation, runaway agent loops, and unintended transactions. | Platform-enforced function-calling allowlists and container sandboxing. |
+
+</details>
+
+<details>
+<summary><b>🛡️ CISA & Five Eyes International Agentic AI Security Advisory</b></summary>
+
+| Security Domain | Agentic Vulnerability Vector | Enforced Mitigation Standard |
+| :--- | :--- | :--- |
+| **Agent Identity** | Shared service accounts and opaque agent execution chains. | Unique cryptographic machine identity (PKI x.509 / workload OAuth2 tokens). |
+| **Privilege Boundaries** | Agent privilege creep and unconstrained tool usage (**OWASP LLM08**). | Platform-level least-privilege allowlists; dynamic runtime authorization. |
+| **Credential Lifecycle** | Static API keys embedded in system prompts or agent memories. | Ephemeral credentials strictly limited to < 1-hour operational time-to-live. |
+| **Runtime Execution** | Unrestricted shell/code execution on production host systems. | Mandatory microVM sandboxing (gVisor/Firecracker) with network egress isolation. |
+| **Containment** | Cascading tool failures and runaway execution loops. | Centralized out-of-band kill-switches and automated circuit breakers. |
+
+</details>
+
+<details>
+<summary><b>⚠️ OWASP Top 10 for Large Language Model Applications</b></summary>
+
+| Vulnerability ID | Vulnerability Name | Mitigation in Audit Playbook |
+| :--- | :--- | :--- |
+| **LLM01** | Prompt Injection | Input token sanitization, structured delimiters, and dual-boundary evaluation. |
+| **LLM02** | Insecure Output Handling | Zero trust downstream consumption; strict output encoding and schema validation. |
+| **LLM03** | Training Data Poisoning | Data supply chain validation, cryptographic hashing, and dataset provenance tracking. |
+| **LLM06** | Sensitive Information Disclosure | Egress filtering, PII/CUI scrubbers, and strict contextual retrieval sandboxing. |
+| **LLM08** | Excessive Agency | Human-in-the-loop gates for high-impact actions and least-privilege API hooks. |
+
+</details>
+
+---
+
+## 👤 Author & Inquiries
+
+* **Author**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[Kelvin Mramba]</span>
+* **Specialization**: Federal Cybersecurity Governance, Risk, & Compliance (GRC) | AI Trust, Safety & Red-Teaming
+* **LinkedIn**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[: https://linkedin.com/in/kelvinmramba]</span>
+* **Email**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[:kelvinmramba@gmail.com]</span>
 
 ### 📖 Citation
-If citing this playbook in academic research, corporate policy, or technical governance documentation:
+If citing or adapting this repository in academic research, enterprise AI policies, or federal GRC architectures:
 
 
-@misc{enterprise_ai_governance_2026,
-  author       = {[Kelvin Mramba},
-  title        = {{Enterprise AI Governance & Trustworthiness Audit Playbook}},
+@misc{genai_governance_agentic_defense_2026,
+  author       = {<span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[Kelvin Mramba]</span>},
+  title        = {{GenAI-Governance-and-Agentic-Defense: An Operational Risk Architecture & Technical Assurance Framework for Frontier Models and Autonomous Agents}},
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
+  howpublished = {\url{https://github.com/<span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[Vinnystyle1]</span>/GenAI-Governance-and-Agentic-Defense}}
+}
