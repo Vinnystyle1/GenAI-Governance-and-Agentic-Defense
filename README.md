@@ -1,6 +1,3 @@
-
-
-
 <div align="center">
 
 # GenAI-Governance-and-Agentic-Defense
@@ -74,12 +71,12 @@ This repository is organized around a five-tier defense-in-depth model that conn
 ### Detailed Architectural Specifications
 
 <details>
-<summary><b>Tier 1: Strategic Governance & Institutional Authority (OMB M-24-10 / NIST AI RMF GOVERN)</b></summary>
+<summary><b>Tier 1: Strategic Governance & Institutional Authority (OMB M-24-10 / NIST AI RMF GOVERN) — [LIVE ARTIFACT]</b></summary>
 
 * **Institutional Authority:** Enacts the governance authorities of the **Chief AI Officer (CAIO)** and charters the **Enterprise AI Governance Board (EAIGB)**, integrating the CISO, Chief Privacy Officer (CPO), Chief Legal Officer (CLO), Chief Data Officer (CDO), and Mission System Owners.
 * **Voting Quorum & Determinations:** Formalizes a mandatory 60% voting quorum requiring affirmative concurrence from both Security and Legal/Privacy before any high-impact deployment can proceed.
 * **Three-Tier Impact Stratification:**
-  * **Tier 3 (High-Impact / Rights- & Safety-Impacting):** Mandatory CAIO and EAIGB formal voting; full pre-deployment red-teaming, TEVV audits, and continuous continuous monitoring required.
+  * **Tier 3 (High-Impact / Rights- & Safety-Impacting):** Mandatory CAIO and EAIGB formal voting; full pre-deployment red-teaming, TEVV audits, and continuous monitoring required.
   * **Tier 2 (Internal Enterprise Operations):** Semi-autonomous internal systems (e.g., code assist, internal knowledge search); requires baseline technical audits and annual re-certification.
   * **Tier 1 (Low-Risk Productivity Utilities):** Non-sensitive exploratory utilities with zero corporate data ingress; expedited self-attestation.
 * **Core Artifact:** [`docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md`](docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md)
@@ -87,12 +84,16 @@ This repository is organized around a five-tier defense-in-depth model that conn
 </details>
 
 <details>
-<summary><b>Tier 2: Operational Intake & Use-Case Inventory Engine (OMB M-24-10 Section 3)</b></summary>
+<summary><b>Tier 2: Operational Intake & Use-Case Inventory Engine (OMB M-24-10 Section 3) — [LIVE ARTIFACT]</b></summary>
 
-* **System Identification & Ingestion:** Captures comprehensive system profiles including model architecture (commercial SaaS, fine-tuned open-weights, proprietary embeddings), hosting boundary, and data ingress classifications.
-* **Rights- and Safety-Impacting Presumption Lists:** Operationalizes OMB M-24-10 Appendix I (e.g., biometric identification, criminal justice, benefits determination, critical infrastructure control, automated personnel actions).
-* **Supply Chain & Provenance Vetting:** Tracks Foundation Model vendors, Model Cards, training data provenance, licensing, and vendor data retention/training opt-out verification.
-* **Core Artifact:** `01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv` *(Checkpoint 2)*
+* **System Identification & Ingestion:** Captures comprehensive system profiles across 15 enterprise use cases (commercial lending, biometric physical access, clinical triage, SCADA grid optimization, autonomous SOC, and HR screening).
+* **24-Field Regulatory Schema:**
+  * *Metadata & Provenance:* Model architecture (open-weights vs. commercial SaaS API), parameter scale, training data provenance, hosting boundary, and system steward contact.
+  * *Statutory Impact Determinations:* Presumption mapping under **OMB M-24-10 Appendix I** (Rights-Impacting vs. Safety-Impacting) and Enterprise Charter Tier 1–3 classification.
+  * *Agentic & Autonomy Profiling:* Tool-calling hooks, external API bindings, autonomy level (Advisory, Semi-Autonomous, Autonomous), and CISA Agentic Risk Ratings.
+  * *Identity & Authorization Telemetry:* Cryptographic machine identity types (SPIRE SVIDs, mTLS PKI certs, ephemeral OAuth2 tokens <1hr), continuous inference monitoring sensors, and CAIO formal determination dates.
+* **Open Data Compliance:** Formatted in UTF-8-with-BOM (`utf-8-sig`) with explicit tagging for public releasability under the OPEN Government Data Act.
+* **Core Artifact:** [`01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv`](01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv)
 
 </details>
 
@@ -136,8 +137,8 @@ This repository is organized around a five-tier defense-in-depth model that conn
 | Checkpoint | Deliverable File | Core Standards Aligned | Operational Focus | Status |
 | :---: | :--- | :--- | :--- | :---: |
 | **CP 1** | **[`00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md`](docs/00_ENTERPRISE_AI_GOVERNANCE_CHARTER.md)** | OMB M-24-10, NIST AI RMF (GOVERN) | Institutional charter, CAIO authorities, EAIGB voting matrix, and 3-tier risk classification. | **Completed** |
-| **CP 2** | **`01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv`** | OMB M-24-10 Sec. 3(a)(iv), Appendix I | Operational inventory tracking model architecture, training provenance, tool-calling hooks, and safety/rights presumpions. | 🔄 *In Progress* |
-| **CP 3** | **`02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md`** | NIST AI 600-1, OWASP LLM 1.0, NSA/CISA | Concrete test procedures for prompt injection, data leakage, confabulation, and demographic bias. | ⏳ *Planned* |
+| **CP 2** | **[`01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv`](01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv)** | OMB M-24-10 Sec. 3(a)(iv), Appendix I, NIST AI RMF (MAP) | 24-field operational inventory tracking 15 systems: model cards, tool-calling hooks, rights/safety determinations, and ephemeral machine identities. | **Completed** |
+| **CP 3** | **`02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md`** | NIST AI 600-1, OWASP LLM 1.0, NSA/CISA | Concrete test procedures for prompt injection, data leakage, confabulation, and demographic bias. | 🔄 *Next Up* |
 | **CP 4** | **`03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md`** | CISA Agentic AI Guide, Five Eyes Joint Advisory | Platform-enforced allowlists, ephemeral PKI agent identities, container sandboxing, and circuit breakers. | ⏳ *Planned* |
 | **CP 5** | **`04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md`** | OMB M-24-10 Sec. 5, NIST AI RMF (MANAGE) | CAIO Risk Determination & Authorization Memo template, runaway agent kill-switch, and appeal procedures. | ⏳ *Planned* |
 
@@ -213,19 +214,21 @@ This repository is organized around a five-tier defense-in-depth model that conn
 
 ## 👤 Author & Inquiries
 
-* **Author**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Kelvin Mramba</span>
+* **Author**: Kelvin Mramba
 * **Specialization**: Federal Cybersecurity Governance, Risk, & Compliance (GRC) | AI Trust, Safety & Red-Teaming
-* **LinkedIn**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;"> https://linkedin.com/in/kelvinmramba</span>
-* **Email**: <span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[:kelvinmramba@gmail.com]</span>
+* **GitHub**: [github.com/vinnystyle1]([suspicious link removed])
+* **LinkedIn**: [[suspicious link removed]](https://[suspicious link removed])
+* **Email**: [kelvinmramba@gmail.com](mailto:kelvinmramba@gmail.com)
 
 ### 📖 Citation
 If citing or adapting this repository in academic research, enterprise AI policies, or federal GRC architectures:
 
-
-@misc{genai_governance_agentic_defense_2026,
-  author       = {<span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">[Kelvin Mramba]</span>},
+bibtex
+@misc{mramba_ai_governance_2026,
+  author       = {Kelvin Mramba},
   title        = {{GenAI-Governance-and-Agentic-Defense: An Operational Risk Architecture & Technical Assurance Framework for Frontier Models and Autonomous Agents}},
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
-  howpublished = {\url{https://github.com/<span style="color: #ff4d4f; background-color: #3a1d1d; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Vinnystyle1</span>/GenAI-Governance-and-Agentic-Defense}
+
+}
