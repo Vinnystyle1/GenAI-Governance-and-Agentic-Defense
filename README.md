@@ -10,7 +10,6 @@ The rapid enterprise integration of foundation models, generative tools, and aut
 
 **The Enterprise AI Governance & Trustworthiness Audit Playbook** translates these federal mandates into an end-to-end, practitioner-grade operational toolkit. Rather than stopping at abstract policies, this repository provides the exact instruments required by Chief AI Officers (CAIOs), Authorizing Officials (AOs), and compliance auditors to inventory, test, authorize, and control generative and agentic AI systems.
 
----
 
 ## 🏛️ The Five-Tier Operational Architecture
 
@@ -23,7 +22,7 @@ The rapid enterprise integration of foundation models, generative tools, and aut
                                     ▼
 ┌────────────────────────────────────────────────────────────────────────┐
 │               TIER 2: OPERATIONAL INTAKE & INVENTORY ENGINE            │
-│    Annual AI Use-Case Register  •  OMB M-24-10 Rights/Safety Presumption│
+│    Annual AI Use-Case Register  • OMB M-24-10 Rights/Safety Presumption│
 │    Data Classification & Provenance Tracking  •  Vendor SLA Review     │
 └───────────────────────────────────┬────────────────────────────────────┘
                                     │
@@ -37,7 +36,7 @@ The rapid enterprise integration of foundation models, generative tools, and aut
                                     ▼
 ┌────────────────────────────────────────────────────────────────────────┐
 │             TIER 4: AUTONOMOUS AGENT BOUNDARIES & SANDBOXING           │
-│    CISA Agentic AI Guidelines  •  Cryptographic PKI Agent Identities    │
+│    CISA Agentic AI Guidelines  •  Cryptographic PKI Agent Identities   |
 │    Ephemeral Credentials (<1hr)  •  Platform Least-Privilege Allowlists│
 └───────────────────────────────────┬────────────────────────────────────┘
                                     │
@@ -49,7 +48,6 @@ The rapid enterprise integration of foundation models, generative tools, and aut
 └────────────────────────────────────────────────────────────────────────┘
 
 
----
 
 ## 📂 Deliverables & Repository Staging Roadmap
 
@@ -63,7 +61,7 @@ This playbook is organized across five staged checkpoints, providing complete li
 | **CP 4** | **`03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md`** | CISA Agentic AI Guide, Five Eyes Joint Advisory | Platform-enforced allowlists, ephemeral PKI agent identities, container sandboxing, and circuit breakers. | *Planned* |
 | **CP 5** | **`04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md`** | OMB M-24-10 Sec. 5, NIST AI RMF (MANAGE) | CAIO Risk Determination & Authorization Memo template, runaway agent kill-switch, and appeal procedures. | *Planned* |
 
----
+
 
 ## ⚖️ Key Federal Framework Crosswalk
 
@@ -74,7 +72,7 @@ This playbook is organized across five staged checkpoints, providing complete li
 │ OMB Memorandum M-24-10  │ Chief AI Officer (CAIO) role, Governance     │
 │                         │ Board, Annual Inventory, Minimum Practices   │
 ├─────────────────────────┼──────────────────────────────────────────────┤
-│ NIST AI RMF 1.0         │ Govern, Map, Measure, Manage core lifecycle   │
+│ NIST AI RMF 1.0         │ Govern, Map, Measure, Manage core lifecycle  │
 │ (NIST AI 100-1)         │ functions and Trustworthy AI characteristics │
 ├─────────────────────────┼──────────────────────────────────────────────┤
 │ NIST AI 600-1           │ 12 specialized Generative AI risk profiles   │
@@ -87,7 +85,6 @@ This playbook is organized across five staged checkpoints, providing complete li
 │                         │ LLM06 Data Leakage, LLM08 Excessive Agency   │
 └─────────────────────────┴──────────────────────────────────────────────┘
 
----
 
 ## 👤 Author & Professional Inquiries
 
