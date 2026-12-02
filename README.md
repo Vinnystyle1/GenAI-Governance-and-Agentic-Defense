@@ -27,24 +27,23 @@ In response, federal oversight has shifted from voluntary guidelines to binding 
 
 This repository is organized around a five-tier defense-in-depth model that connects strategic executive oversight directly to runtime agent execution boundaries:
 
-
 ┌──────────────────────────────────────────────────────────────────────────────────┐
 │                      TIER 1: STRATEGIC GOVERNANCE CHARTER                        │
 │   OMB M-24-10 CAIO Mandate  •  Enterprise AI Governance Board (EAIGB) Quorum     │
-│   NIST AI RMF (GOVERN Function)  •  3-Tier Socio-Technical Impact Categorization  │
+│   NIST AI RMF (GOVERN Function)  •  3-Tier Socio-Technical Impact Categorization │
 └────────────────────────────────────────┬─────────────────────────────────────────┘
                                          │
                                          ▼
 ┌──────────────────────────────────────────────────────────────────────────────────┐
 │                  TIER 2: OPERATIONAL INTAKE & INVENTORY ENGINE                   │
 │   Annual Public/Agency Inventory  •  OMB M-24-10 Rights/Safety Presumption Lists │
-│   Model Provenance & Card Verification  •  Training Data Ingress Classification │
+│   Model Provenance & Card Verification  •  Training Data Ingress Classification  │
 └────────────────────────────────────────┬─────────────────────────────────────────┘
                                          │
                                          ▼
 ┌──────────────────────────────────────────────────────────────────────────────────┐
 │                 TIER 3: TECHNICAL TRUSTWORTHINESS AUDIT ENGINE                   │
-│   NIST AI 600-1 GenAI Profile  •  OWASP Top 10 for LLMs Vulnerability Matrix    │
+│   NIST AI 600-1 GenAI Profile  •  OWASP Top 10 for LLMs Vulnerability Matrix     │
 │   Adversarial Prompt Injection TEVV  •  Confabulation & Bias Benchmark Protocols │
 └────────────────────────────────────────┬─────────────────────────────────────────┘
                                          │
@@ -61,7 +60,6 @@ This repository is organized around a five-tier defense-in-depth model that conn
 │   Formal CAIO Risk Determination Memo  •  Real-Time Drift & Egress Telemetry     │
 │   Emergency Out-of-Band Agent Kill-Switch  •  Human Redress & Appeal Workflows   │
 └──────────────────────────────────────────────────────────────────────────────────┘
-
 
 ### Detailed Architectural Specifications
 
@@ -125,13 +123,14 @@ This repository is organized around a five-tier defense-in-depth model that conn
 </details>
 
 <details>
-<summary><b>Tier 5: Authorization Decision & Incident Response (OMB M-24-10 / NIST AI RMF MANAGE)</b></summary>
+<summary><b>Tier 5: Authorization Decision & Incident Response (OMB M-24-10 / NIST AI RMF MANAGE) — [LIVE ARTIFACT]</b></summary>
 
-* **Formal Authorization Package:** Transition from intake and audit to executive sign-off via the **CAIO AI Risk Determination & Authorization Memo** (issuing Full Authorization, Conditional Authorization with Guardrails, or Rejection).
-* **Continuous Operational Telemetry:** Real-time drift detection, prompt injection monitoring, and automated alerts for anomalous output patterns.
-* **Emergency Containment Playbook:** Rapid-response runbooks for compromised agents, data poisoning, cascading tool failures, and the **Emergency Autonomous Agent Kill-Switch Protocol**.
-* **Human Redress & Accountability:** Formal appeal channels and fallback human adjudication pathways for affected individuals under federal rights-impacting mandates.
-* **Core Artifacts:** `docs/04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md` *(Checkpoint 5)*
+* **CAIO Risk Determination & Authorization Memo:** Formal executive instrument synthesizing TEVV audit metrics, residual risks, and binding operational conditions into formal authorization decisions (operationalized reference case for `AI-SYS-001` Commercial Lending Suite).
+* **AI Incident Severity Taxonomy:** Standardized 4-tier incident model (P1 Catastrophic through P4 Low) with accelerated containment Service Level Agreements (SLAs) as tight as $\le 15\text{ minutes}$.
+* **Specialized Triage Runbooks:** Step-by-step incident response procedures for compromised agent workload identities, RAG prompt injection exfiltrations, runaway autonomous loops, and fine-tuning data poisoning.
+* **Emergency Agent Kill-Switch Protocol:** Deterministic, out-of-band severance workflow executing sub-30-second network blackholing, cryptographic SVID annihilation, container freezing (`cgroups v2`), and forensic memory dumping.
+* **Mandatory Rights-Impacting Human Redress (OMB M-24-10 Sec. 5):** Standardized plain-language adverse action disclosures, independent human *de novo* re-evaluations, and systemic bias feedback loops for affected individuals.
+* **Core Artifact:** [`docs/04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md`](docs/04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md)
 
 </details>
 
@@ -145,7 +144,7 @@ This repository is organized around a five-tier defense-in-depth model that conn
 | **CP 2** | **[`01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv`](01_AI_SYSTEM_INTAKE_AND_INVENTORY_REGISTER.csv)** | OMB M-24-10 Sec. 3(a)(iv), Appendix I, NIST AI RMF (MAP) | 24-field operational inventory tracking 15 systems: model cards, tool-calling hooks, rights/safety determinations, and ephemeral machine identities. | **Completed** |
 | **CP 3** | **[`02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md`](docs/02_NIST_AI_600-1_AND_OWASP_AUDIT_CHECKLIST.md)** | NIST AI 600-1, OWASP LLM 1.0, NSA/CISA, NIST AI RMF (MEASURE) | Concrete TEVV test procedures across 6 audit suites: prompt injection, factual grounding, privacy, agentic hooks, bias, and scoring calculus. | **Completed** |
 | **CP 4** | **[`03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md`](docs/03_AGENTIC_TOOL_CALLING_PRIVILEGE_MATRIX.md)** | CISA Agentic AI Guide, Five Eyes Joint Advisory, NIST SP 800-53 (AC-6, SC-3) | Platform-enforced allowlists, ephemeral PKI agent identities, container sandboxing, and circuit breakers. | **Completed** |
-| **CP 5** | **`04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md`** | OMB M-24-10 Sec. 5, NIST AI RMF (MANAGE) | CAIO Risk Determination & Authorization Memo template, runaway agent kill-switch, and appeal procedures. | 🔄 *Next Up* |
+| **CP 5** | **[`04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md`](docs/04_AI_INCIDENT_PLAYBOOK_AND_DECISION_MEMO.md)** | OMB M-24-10 Sec. 5, NIST AI RMF (MANAGE), NIST SP 800-61 Rev. 2 | CAIO Risk Determination & Authorization Memo template, runaway agent kill-switch, and appeal procedures. | **Completed** |
 
 ---
 
@@ -228,7 +227,7 @@ This repository is organized around a five-tier defense-in-depth model that conn
 ### 📖 Citation
 If citing or adapting this repository in academic research, enterprise AI policies, or federal GRC architectures:
 
-
+bibtex
 @misc{mramba_ai_governance_2026,
   author       = {Kelvin Mramba},
   title        = {{GenAI-Governance-and-Agentic-Defense: An Operational Risk Architecture & Technical Assurance Framework for Frontier Models and Autonomous Agents}},
